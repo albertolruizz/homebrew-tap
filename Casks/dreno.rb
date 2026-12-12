@@ -1,6 +1,6 @@
 cask "dreno" do
-  version "1.0.0"
-  sha256 "b08139721c3c91d1f055cd5d557d25b1c91dcc84951a7de99a51184cd3d8c322"
+  version "1.0.1"
+  sha256 "e52c676dfdbfa37329c2dbd551ca5d0dba81c6de00c3408061f9d873ac6cebad"
 
   url "https://dreno.app/downloads/Dreno-#{version}.dmg"
   name "Dreno"
